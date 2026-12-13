@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "name": "unlimitedbd-cinema-engine",
+  "title": "UnlimitedBD Cinema Engine",
+  "summary": "Coordinate a reproducible Blender-to-Resolve production release using immutable verified stage evidence, dependency checks and final artifact digest validation.",
+  "collection": "UnlimitedBD Labs",
+  "attribution": "Created and owned by Shoukhin.",
+  "license": "MIT",
+  "language": "Python",
+  "runtime": "Python 3.10+",
+  "dependencies": "Python standard library",
+  "interface": {
+    "kind": "cli",
+    "example": "python tool.py example.json",
+    "inputs": "Project ID, stage evidence for scene, render, handoff, edit, color, audio, export and quality, each with content digests and approval flags; optional stable workspace.",
+    "outputs": "Release readiness gate, dependency and integrity errors, and verified release artifact inventory.",
+    "limitations": "Orchestrates evidence and release checks, not actual GUI control or automatic publication. Stage evidence is operator supplied; it does not authenticate the producer or prove that Resolve ran. Human review required for quality. Only flat trusted local files; no production changes. No videos or proprietary SDK assets bundled."
+  },
+  "source_files": [
+    "core.py",
+    "tool.py",
+    "example.json"
+  ],
+  "test_files": [
+    "test_core.py"
+  ],
+  "test_command": "python -m unittest -v",
+  "topics": [
+    "blender",
+    "davinci-resolve",
+    "cinema-production",
+    "orchestration",
+    "release-verification",
+    "python",
+    "open-source",
+    "unlimitedbd-labs",
+    "automation"
+  ],
+  "hashtags": [
+    "#Blender",
+    "#DavinciResolve",
+    "#CinemaProduction",
+    "#Orchestration",
+    "#ReleaseVerification",
+    "#Python",
+    "#OpenSource",
+    "#UnlimitedbdLabs",
+    "#Automation"
+  ],
+  "docs": {
+    "readme": "README.md",
+    "llms": "llms.txt"
+  },
+  "discovery_text": "Coordinate a reproducible Blender-to-Resolve production release using immutable verified stage evidence, dependency checks and final artifact digest validation. Inputs: Project ID, stage evidence for scene, render, handoff, edit, color, audio, export and quality, each with content digests and approval flags; optional stable workspace. Outputs: Release readiness gate, dependency and integrity errors, and verified release artifact inventory. Limits: Orchestrates evidence and release checks, not actual GUI control or automatic publication. Stage evidence is operator supplied; it does not authenticate the producer or prove that Resolve ran. Human review required for quality. Only flat trusted local files; no production changes. No videos or proprietary SDK assets bundled.",
+  "metadata_format": "UnlimitedBD Labs custom discovery metadata; not execution authorization."
+}

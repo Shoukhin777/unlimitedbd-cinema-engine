@@ -1,0 +1,18 @@
+# UnlimitedBD Cinema Engine
+
+> Coordinate a reproducible Blender-to-Resolve production release using immutable verified stage evidence, dependency checks and final artifact digest validation.
+
+Created and owned by Shoukhin.
+
+- [README](README.md)
+- [Metadata](project-metadata.json)
+- [Core](core.py)
+- [CLI](tool.py)
+- [Tests](test_core.py)
+- [License](LICENSE)
+
+Inputs: Project ID, stage evidence for scene, render, handoff, edit, color, audio, export and quality, each with content digests and approval flags; optional stable workspace.
+
+Outputs: Release readiness gate, dependency and integrity errors, and verified release artifact inventory.
+
+Limits: Orchestrates evidence and release checks, not actual GUI control or automatic publication. Stage evidence is operator supplied; it does not authenticate the producer or prove that Resolve ran. Human review required for quality. Only flat trusted local files; no production changes. No videos or proprietary SDK assets bundled.
